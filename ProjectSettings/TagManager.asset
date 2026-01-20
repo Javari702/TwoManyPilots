@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Pig
+  - Spawn Location
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Cloud
+  - Player
+  - Enemy
+  - Barrier
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 1304427815
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Main Sprites
+    uniqueID: 4179176639
+    locked: 0
+  - name: Cloud
+    uniqueID: 316274605
+    locked: 0
+  m_RenderingLayers:
+  - Default
